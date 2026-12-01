@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohd Ayan Ansari | 3D Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Full-screen Interactive 3D WebGL Canvas -->
+    <canvas id="bg-3d" aria-hidden="true"></canvas>
+    <div class="ambient-glow glow-1" aria-hidden="true"></div>
+    <div class="ambient-glow glow-2" aria-hidden="true"></div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <!-- HEADER -->
+    <header id="header">
+        <a href="#home" class="logo">Ayan<span>.</span></a>
+
+        <nav id="nav-menu">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#experience" class="nav-link">Experience</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#certificates" class="nav-link">Certificates</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+            <button id="theme-btn" aria-label="Toggle Light/Dark Theme" title="Toggle Theme">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+            <button id="menu-btn" aria-label="Toggle Navigation Menu" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <div class="hero-text reveal">
+                <div class="status-pill">
+                    <span class="pulse-dot"></span>
+                    Seeking Software &amp; Data Science Internships
+                </div>
+
+                <h3>Hello, I'm</h3>
+                <h1 class="hero-title">Mohd Ayan Ansari</h1>
+                <h2 class="typing-wrap">
+                    <span id="typing"></span><span class="cursor">|</span>
+                </h2>
+
+                <p>
+                    Motivated BCA student passionate about Python, Web Development and Data Science.
+                    Seeking internship opportunities to apply programming skills, contribute to
+                    real-world projects, and continue learning in a dynamic technology environment.
+                </p>
+
+                <div class="buttons">
+                    <a href="Mohd_Ayan_Ansari_Resume.docx" target="_blank" class="btn btn-primary">
+                        <i class="fa-solid fa-file-lines"></i> View Resume
+                    </a>
+                    <a href="Mohd_Ayan_Ansari_Resume.docx" download class="btn btn-glass">
+                        <i class="fa-solid fa-download"></i> Download Resume
+                    </a>
+                </div>
+
+                <div class="social">
+                    <a href="https://github.com/Ayanansari84" target="_blank" rel="noopener" aria-label="GitHub"
+                        title="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://ayanansari84.github.io/portfolio/" target="_blank" rel="noopener"
+                        aria-label="Live Portfolio" title="Live Portfolio">
+                        <i class="fa-solid fa-globe"></i>
+                    </a>
+                    <a href="mailto:mohdayanansari251@gmail.com" aria-label="Email" title="Email">
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Interactive 3D Profile Stage -->
+            <div class="hero-stage reveal">
+                <div class="stage-3d" id="hero-3d-card">
+                    <div class="orbit-ring ring-outer"></div>
+                    <div class="orbit-ring ring-inner"></div>
+                    <div class="profile-frame">
+                        <img src="My_image.jpeg" alt="Mohd Ayan Ansari">
+                    </div>
+
+                    <div class="floating-badge badge-top">
+                        <i class="fab fa-python"></i>
+                        <span>Python</span>
+                    </div>
+                    <div class="floating-badge badge-left">
+                        <i class="fa-solid fa-code"></i>
+                        <span>Web Dev</span>
+                    </div>
+                    <div class="floating-badge badge-bottom">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <span>Data Science</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT & EDUCATION -->
+        <section id="about">
+            <div class="section-header reveal">
+                <span class="section-tag">Background &amp; Education</span>
+                <h2 class="heading">About Me</h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="glass-card tilt-card reveal" data-tilt>
+                    <div class="tilt-glare"></div>
+                    <div class="tilt-content about-main">
+                        <div class="about-icon-3d">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <h3>Education &amp; Profile</h3>
+                        <p>
+                            I'm pursuing a <strong>Bachelor of Computer Applications (BCA)</strong> from
+                            <strong>Amrapali University, Uttarakhand</strong> (2024 – 2027). With hands-on
+                            front-end internship experience and projects spanning Three.js 3D web simulations,
+                            AI voice assistants, and full-stack PHP/MySQL apps, I love turning ideas into
+                            practical software.
+                        </p>
+
+                        <div class="edu-timeline">
+                            <div class="edu-item">
+                                <span class="edu-year">2024 – 2027</span>
+                                <div>
+                                    <h4>Bachelor of Computer Applications (BCA)</h4>
+                                    <p>Amrapali University, Uttarakhand</p>
+                                </div>
+                            </div>
+                            <div class="edu-item">
+                                <span class="edu-year">2024</span>
+                                <div>
+                                    <h4>Intermediate (Class XII)</h4>
+                                    <p>Uttarakhand Board</p>
+                                </div>
+                            </div>
+                            <div class="edu-item">
+                                <span class="edu-year">2022</span>
+                                <div>
+                                    <h4>High School (Class X)</h4>
+                                    <p>Uttarakhand Board</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="about-meta">
+                            <span><i class="fa-solid fa-location-dot"></i> Kichha, Uttarakhand</span>
+                            <span><i class="fa-solid fa-language"></i> Hindi, English, Urdu</span>
+                            <span><i class="fa-solid fa-rocket"></i> Space Tech &amp; Open Source</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stats-stack">
+                    <div class="glass-card stat-card tilt-card reveal" data-tilt>
+                        <div class="tilt-glare"></div>
+                        <div class="tilt-content">
+                            <span class="stat-num">1 Mo</span>
+                            <span class="stat-label">Front-End Internship</span>
+                        </div>
+                    </div>
+                    <div class="glass-card stat-card tilt-card reveal" data-tilt>
+                        <div class="tilt-glare"></div>
+                        <div class="tilt-content">
+                            <span class="stat-num">3</span>
+                            <span class="stat-label">Featured Projects</span>
+                        </div>
+                    </div>
+                    <div class="glass-card stat-card tilt-card reveal" data-tilt>
+                        <div class="tilt-glare"></div>
+                        <div class="tilt-content">
+                            <span class="stat-num">3</span>
+                            <span class="stat-label">Certifications &amp; Awards</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section id="experience">
+            <div class="section-header reveal">
+                <span class="section-tag">Internship / Work Experience</span>
+                <h2 class="heading">Experience</h2>
+            </div>
+
+            <div class="glass-card exp-card tilt-card reveal" data-tilt>
+                <div class="tilt-glare"></div>
+                <div class="tilt-content">
+                    <div class="exp-header">
+                        <div class="exp-title-wrap">
+                            <div class="exp-icon"><i class="fa-solid fa-briefcase"></i></div>
+                            <div>
+                                <h3>Front-End Web Development Intern</h3>
+                                <p class="exp-company">Web DigiTech IT Solutions, Noida</p>
+                            </div>
+                        </div>
+                        <span class="exp-date">
+                            <i class="fa-regular fa-calendar"></i> Jun 2026 – Jul 2026
+                        </span>
+                    </div>
+
+                    <ul class="exp-list">
+                        <li>Completed a one-month internship focused on Front-End Web Development, building responsive and user-friendly web interfaces.</li>
+                        <li>Learned and applied fundamentals of HTML, CSS, and JavaScript for creating responsive web pages, forms, layouts, and navigation.</li>
+                        <li>Gained practical experience in debugging, testing, improving website performance, and using version control with Git/GitHub.</li>
+                        <li>Followed basic software development best practices and demonstrated strong enthusiasm, dedication, and willingness to learn.</li>
+                    </ul>
+
+                    <div class="tech-pills exp-pills">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>Responsive UI</span>
+                        <span>Debugging &amp; Testing</span>
+                        <span>Git / GitHub</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills">
+            <div class="section-header reveal">
+                <span class="section-tag">Technical &amp; Professional</span>
+                <h2 class="heading">Skills</h2>
+            </div>
+
+            <div class="skills-grid">
+                <div class="glass-card skill-card tilt-card reveal" data-tilt>
+                    <div class="tilt-glare"></div>
+                    <div class="tilt-content">
+                        <div class="skill-icon"><i class="fab fa-python"></i></div>
+                        <h3>Python</h3>
+                        <span class="skill-type">Programming Language</span>
+                    </div>
+                </div>
+
+                <div class="glass-card skill-card tilt-card reveal" data-tilt>
+                    <div class="tilt-glare"></div>
+                    <div class="tilt-content">
+                        <div class="skill-icon"><i class="fab fa-js"></i></div>
+                        <h3>JavaScript</h3>
+                        <span class="skill-type">Programming Language</span>
+                    </div>
+                </div>
+
+                <div class="glass-card skill-card tilt-card reveal" data-tilt>
+                    <div class="tilt-glare"></div>
+                    <div class="tilt-content">
+                        <div class="skill-icon"><i class="fab fa-php"></i></div>
+                        <h3>PHP</h3>
+                        <span class="skill-type">Programming Language</span>
+                    </div>
+                </div>
+
+                <div class="glass-card skill-card tilt-card reveal" data-tilt>
+                    <div class="tilt-glare"></div>
+                    <div class="tilt-content">
+                        <div class="skill-icon"><i class="fab fa-html5"></i></div>
+                        <h3>HTML</h3>
+                        <span class="skill-type">Markup &amp; Structure</span>
+                    </div>
+                </div>
+
+                <div class="glass-card skill-card tilt-card reveal" data-tilt>
+                    <div class="tilt-glare"></div>
+                    <div class="tilt-content">
+                        <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+                        <h3>CSS</h3>
+                        <span class="skill-type">Responsive &amp; 3D UI</span>
+                    </div>
+                </div>
+
+                <div class="glass-card skill-card tilt-card reveal" data-tilt>
+                    <div class="tilt-glare"></div>
+                    <div class="tilt-content">
+                        <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+                        <h3>MySQL</h3>
+                        <span class="skill-type">Relational Database</span>
+                    </div>
+                </div>
+
+                <div class="glass-card skill-card tilt-card reveal" data-tilt>
+                    <div class="tilt-glare"></div>
+                    <div class="tilt-content">
+                        <div class="skill-icon"><i class="fa-solid fa-server"></i></div>
+                        <h3>SQLite</h3>
+                        <span class="skill-type">Embedded Database</span>
+                    </div>
+                </div>
+
+                <div class="glass-card skill-card tilt-card reveal" data-tilt>
+                    <div class="tilt-glare"></div>
+                    <div class="tilt-content">
+                        <div class="skill-icon"><i class="fab fa-github"></i></div>
+                        <h3>GitHub</h3>
+                        <span class="skill-type">Version Control</span>
+                    </div>
+                </div>
+
+                <div class="glass-card skill-card tilt-card reveal" data-tilt>
+                    <div class="tilt-glare"></div>
+                    <div class="tilt-content">
+                        <div class="skill-icon"><i class="fa-solid fa-globe"></i></div>
+                        <h3>Web Development</h3>
+                        <span class="skill-type">Full-Stack &amp; UI</span>
+                    </div>
+                </div>
+
+                <div class="glass-card skill-card tilt-card reveal" data-tilt>
+                    <div class="tilt-glare"></div>
+                    <div class="tilt-content">
+                        <div class="skill-icon"><i class="fa-solid fa-file-word"></i></div>
+                        <h3>MS Office</h3>
+                        <span class="skill-type">Productivity Suite</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="extra-skills-bar glass-card reveal">
+                <div class="extra-group">
+                    <h4><i class="fa-solid fa-user-check"></i> Professional Skills</h4>
+                    <div class="tech-pills">
+                        <span>Problem Solving</span>
+                        <span>Communication</span>
+                        <span>Continuous Learning</span>
+                    </div>
+                </div>
+                <div class="extra-group">
+                    <h4><i class="fa-solid fa-compass"></i> Interests</h4>
+                    <div class="tech-pills">
+                        <span>Web Development</span>
+                        <span>Data Science</span>
+                        <span>Open Source Contribution</span>
+                        <span>Space Technology</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects">
+            <div class="section-header reveal">
+                <span class="section-tag">Featured Work</span>
+                <h2 class="heading">Projects</h2>
+            </div>
+
+            <div class="project-container">
+                <article class="glass-card project-card tilt-card reveal" data-tilt>
+                    <div class="tilt-glare"></div>
+                    <div class="tilt-content">
+                        <div class="project-top">
+                            <span class="project-icon"><i class="fa-solid fa-shuttle-space"></i></span>
+                            <span class="project-index">01</span>
+                        </div>
+                        <h3>ORBIT COMMAND</h3>
+                        <span class="project-subtitle">Space Mission Design Simulator</span>
+                        <p>
+                            Interactive browser-based space mission design &amp; simulation game inspired by
+                            NASA Space Apps Challenge 2026 — with a 3D spacecraft builder (Three.js), 5 mission
+                            scenarios, resource management, 9-phase simulation, real-time telemetry, and
+                            downloadable PDF reports.
+                        </p>
+                        <div class="tech-pills">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>Three.js</span>
+                            <span>Chart.js</span>
+                            <span>FastAPI</span>
+                            <span>Python</span>
+                            <span>SQLite</span>
+                            <span>SQLAlchemy</span>
+                            <span>Pydantic</span>
+                        </div>
+                        <a href="https://github.com/Ayanansari84/orbit-command-game" target="_blank" rel="noopener"
+                            class="project-link">
+                            View Project <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="glass-card project-card tilt-card reveal" data-tilt>
+                    <div class="tilt-glare"></div>
+                    <div class="tilt-content">
+                        <div class="project-top">
+                            <span class="project-icon"><i class="fa-solid fa-microphone-lines"></i></span>
+                            <span class="project-index">02</span>
+                        </div>
+                        <h3>JARVIS V2</h3>
+                        <span class="project-subtitle">Python Voice Assistant</span>
+                        <p>
+                            Desktop voice assistant in Python with speech recognition, text-to-speech, and
+                            OpenAI conversational AI. Supports launching apps/websites, Google &amp; YouTube search,
+                            notes, screenshots, CPU/RAM/Battery monitoring, and Windows system controls.
+                        </p>
+                        <div class="tech-pills">
+                            <span>Python 3.10+</span>
+                            <span>Speech Recognition</span>
+                            <span>pyttsx3 / gTTS</span>
+                            <span>OpenAI API</span>
+                        </div>
+                        <a href="https://github.com/Ayanansari84/Jarvis-voice-assistnt" target="_blank" rel="noopener"
+                            class="project-link">
+                            View Project <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="glass-card project-card tilt-card reveal" data-tilt>
+                    <div class="tilt-glare"></div>
+                    <div class="tilt-content">
+                        <div class="project-top">
+                            <span class="project-icon"><i class="fa-solid fa-cart-shopping"></i></span>
+                            <span class="project-index">03</span>
+                        </div>
+                        <h3>E-Commerce Website</h3>
+                        <span class="project-subtitle">Full-Stack Web Platform</span>
+                        <p>
+                            Built a full-stack e-commerce platform using HTML, CSS, JavaScript, PHP, and MySQL
+                            featuring user login, dynamic product display, and checkout modules.
+                        </p>
+                        <div class="tech-pills">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>PHP</span>
+                            <span>MySQL</span>
+                        </div>
+                        <a href="https://github.com/Ayanansari84/Nova-E-commerce-Website" target="_blank" rel="noopener"
+                            class="project-link">
+                            View Project <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- CERTIFICATES -->
+        <section id="certificates">
+            <div class="section-header reveal">
+                <span class="section-tag">Certifications &amp; Achievements</span>
+                <h2 class="heading">Certificates</h2>
+            </div>
+
+            <div class="cert-grid">
+                <div class="glass-card cert-card tilt-card reveal" data-tilt>
+                    <div class="tilt-glare"></div>
+                    <div class="tilt-content">
+                        <div class="cert-badge"><i class="fa-solid fa-user-astronaut"></i></div>
+                        <h3>NASA International Space Apps Challenge 2026</h3>
+                        <p>Certificate of Participation &bull; Astroverse Experience Pvt. Ltd. at Birla Institute of Applied Sciences, Bhimtal (14–15 Nov 2026)</p>
+                    </div>
+                </div>
+
+                <div class="glass-card cert-card tilt-card reveal" data-tilt>
+                    <div class="tilt-glare"></div>
+                    <div class="tilt-content">
+                        <div class="cert-badge"><i class="fa-solid fa-award"></i></div>
+                        <h3>Basics of Data Science</h3>
+                        <p>Athena Global Education</p>
+                    </div>
+                </div>
+
+                <div class="glass-card cert-card tilt-card reveal" data-tilt>
+                    <div class="tilt-glare"></div>
+                    <div class="tilt-content">
+                        <div class="cert-badge"><i class="fa-solid fa-brain"></i></div>
+                        <h3>AI for Brainstorming and Planning</h3>
+                        <p>Google via Coursera</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact">
+            <div class="section-header reveal">
+                <span class="section-tag">Let's Connect</span>
+                <h2 class="heading">Contact Me</h2>
+            </div>
+
+            <div class="contact-cards">
+                <div class="glass-card contact-item tilt-card reveal" data-tilt>
+                    <div class="tilt-glare"></div>
+                    <div class="tilt-content">
+                        <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:mohdayanansari251@gmail.com">mohdayanansari251@gmail.com</a>
+                        </div>
+                        <button class="copy-btn" data-copy="mohdayanansari251@gmail.com" title="Copy Email">
+                            <i class="fa-regular fa-copy"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="glass-card contact-item tilt-card reveal" data-tilt>
+                    <div class="tilt-glare"></div>
+                    <div class="tilt-content">
+                        <div class="contact-icon"><i class="fab fa-github"></i></div>
+                        <div>
+                            <h4>GitHub</h4>
+                            <a href="https://github.com/Ayanansari84" target="_blank"
+                                rel="noopener">github.com/Ayanansari84</a>
+                        </div>
+                        <a class="copy-btn" href="https://github.com/Ayanansari84" target="_blank" rel="noopener"
+                            title="Open GitHub">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="glass-card contact-item tilt-card reveal" data-tilt>
+                    <div class="tilt-glare"></div>
+                    <div class="tilt-content">
+                        <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <h4>Phone</h4>
+                            <a href="tel:+918218843701">+91 8218843701</a>
+                        </div>
+                        <button class="copy-btn" data-copy="8218843701" title="Copy Phone Number">
+                            <i class="fa-regular fa-copy"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="glass-card contact-item tilt-card reveal" data-tilt>
+                    <div class="tilt-glare"></div>
+                    <div class="tilt-content">
+                        <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <h4>Location</h4>
+                            <span class="contact-text">Kichha, Uttarakhand</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Mohd Ayan Ansari &bull; Kichha, Uttarakhand &bull; 3D Interactive Portfolio</p>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <!-- Three.js UMD for 3D WebGL Background (works on file:// and http://) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
